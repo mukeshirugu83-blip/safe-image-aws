@@ -1,0 +1,12 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "cloud-image-moderation"
+resolve_s3 = true
+s3_prefix = "cloud-image-moderation"
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "ArtifactBucket=\" cloud-image-moderation-sai-2026\" ArtifactKey=\"lambda-package.zip\" CognitoDomainPrefix=\"imgmod-murali-192\" ConfidenceThreshold=\"75\""
+image_repositories = []
+
+[default.global.parameters]
+region = "ap-south-1"
